@@ -64,6 +64,16 @@ More practical projects will be added as I progress.
 
 </div>
 
+## 🐍 Contribution Graph Animation
+
+<div align="center">
+
+![Contribution Snake](https://raw.githubusercontent.com/MaheshG9129/MaheshG9129/output/github-contribution-grid-snake-dark.svg)
+
+*My GitHub contribution graph, animated as a snake.*
+
+</div>
+
 ## 🎯 My Approach
 
 **Learn → Practise → Document → Build → Improve**
