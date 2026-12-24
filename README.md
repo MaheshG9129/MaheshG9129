@@ -46,6 +46,19 @@ I’m building my foundation in **Linux, Cloud Computing, and DevOps** through s
   <img src="https://img.shields.io/badge/Azure-Learning-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
 </p>
 
+
+## ⚙️ Animated DevOps Pipeline
+
+<div align="center">
+
+<img src="assets/devops-pipeline.svg" alt="Animated DevOps pipeline: Git → GitHub → Jenkins → Docker → Kubernetes → AWS → Deployment" width="100%"/>
+
+**Git → GitHub → Jenkins → Docker → Kubernetes → AWS → Deployment**
+
+*An illustrative view of the tools and stages I'm exploring in my Cloud & DevOps learning journey.*
+
+</div>
+
 ## 📂 Featured Repositories
 
 | Repository | What you'll find |
