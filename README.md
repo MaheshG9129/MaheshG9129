@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Cloud and DevOps Learning Journey" width="100%" />
+<img src="assets/profile-banner.svg?v=2" alt="Cloud and DevOps Learning Journey" width="100%" />
 
 # Hi, I'm Mahesh 👋
 
