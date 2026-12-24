@@ -47,7 +47,6 @@ I’m building my foundation in **Linux, Cloud Computing, and DevOps** through s
 </p>
 
 
-## ⚙️ Animated DevOps Pipeline
 
 <div align="center">
 
@@ -60,7 +59,6 @@ I’m building my foundation in **Linux, Cloud Computing, and DevOps** through s
 </div>
 
 
-## ☁️ Animated Cloud Architecture
 
 <div align="center">
 
@@ -70,7 +68,6 @@ I’m building my foundation in **Linux, Cloud Computing, and DevOps** through s
 
 </div>
 
-## 🧩 Animated Technology Showcase
 
 <div align="center">
 
