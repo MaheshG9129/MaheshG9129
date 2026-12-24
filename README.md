@@ -59,6 +59,25 @@ I’m building my foundation in **Linux, Cloud Computing, and DevOps** through s
 
 </div>
 
+
+## ☁️ Animated Cloud Architecture
+
+<div align="center">
+
+<img src="assets/cloud-architecture.svg" alt="Illustrative AWS and Microsoft Azure cloud architecture showing networking, compute, storage and monitoring" width="100%"/>
+
+*Exploring common cloud building blocks across AWS and Azure.*
+
+</div>
+
+## 🧩 Animated Technology Showcase
+
+<div align="center">
+
+<img src="assets/technology-icons.svg" alt="Animated technology tiles for Linux, Ubuntu, Bash, AWS, Azure, Docker, Kubernetes and Jenkins" width="100%"/>
+
+</div>
+
 ## 📂 Featured Repositories
 
 | Repository | What you'll find |
