@@ -84,14 +84,15 @@ I’m building my foundation in **Linux, Cloud Computing, and DevOps** through s
 
 More practical projects will be added as I progress.
 
-## 📊 GitHub Snapshot
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MaheshG9129&show_icons=true&hide_border=true&theme=transparent" alt="Mahesh's GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaheshG9129&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
+<img src="https://raw.githubusercontent.com/MaheshG9129/MaheshG9129/metrics/github-metrics.svg" alt="Mahesh's GitHub statistics, activity, and language insights" width="100%" />
 
 </div>
+
+*Statistics are generated automatically every week through GitHub Actions. The first report will appear after the workflow completes successfully.*
 
 ## 🐍 Contribution Graph Animation
 
