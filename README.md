@@ -88,11 +88,11 @@ More practical projects will be added as I progress.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MaheshG9129/MaheshG9129/metrics/github-metrics.svg" alt="Mahesh's GitHub statistics, activity, and language insights" width="100%" />
+<img src="https://raw.githubusercontent.com/MaheshG9129/MaheshG9129/metrics/github-metrics.svg" alt="Mahesh's GitHub statistics, activity, and language insights" width="55%" />
 
 </div>
 
-*Statistics are generated automatically every week through GitHub Actions. The first report will appear after the workflow completes successfully.*
+*Statistics are refreshed automatically every week through GitHub Actions.*
 
 ## 🐍 Contribution Graph Animation
 
